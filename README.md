@@ -372,6 +372,7 @@
   + https://github.com/opencv/cvat
   + https://github.com/saic-vul/fbrs_interactive_segmentation
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=mrgloom_awesome-semantic-segmentation) - Follow developers on GitHub and see what repos they star. Like a social feed for repo discovery.
 ## Results:
 
   + [MSRC-21](http://rodrigob.github.io/are_we_there_yet/build/semantic_labeling_datasets_results.html)
