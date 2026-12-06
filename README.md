@@ -357,6 +357,7 @@
 
 ## Starter code
   + https://github.com/mrgloom/keras-semantic-segmentation-example
+  + [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free MCP server for searching cs.CV and segmentation preprints on arXiv.
 
 ## Annotation Tools:
 
